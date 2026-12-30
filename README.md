@@ -1,9 +1,9 @@
 Hi, I'm Ronald 👋
 
-I am a Chemical Engineering and Software Engineering student from Colombia. I was inspired by Richard Feynman to explore how atoms can be rearranged to form new products. Now, I'm interested in the intersection of web development, machine learning, optimization, bioprocesses, bioinformatics, cloud computing & iot to solve global problems. 
+I am a Chemical Engineering and Software Engineer from Colombia. I am currently pursuing a PhD in Chemical Engineering at Rowan University, where I explore the intersection of modeling, AI, materials engineering, additive manufacturing, recycling processes, optimization, and other interesting things.  
 
 You can reach me at 
-rborjaroman@gmail.com
+borjar55@rowan.edu 
 
 <!--
 **ronaldborja/ronaldborja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
